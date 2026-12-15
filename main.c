@@ -5,7 +5,7 @@ int main()
   int n;
   int s=0;
     scanf("%d", &n);
-   while (i =1; i<=n; i++)
+   for (i =1; i<=n; i++)
   {
     printf("%d", s);
   }
