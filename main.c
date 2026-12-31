@@ -7,9 +7,9 @@ int main()
 { 
   int a, b;
   int s= subtract(a, b);
-  scanf("%d, %d", &a, &b);
+  scanf("%d %d", &a, &b);
   {
-  printf ("%d", s); 
+  printf ("%d", subtract(a, b)); 
   }
   return 0;
 }
