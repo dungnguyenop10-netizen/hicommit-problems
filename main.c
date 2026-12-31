@@ -7,9 +7,8 @@ int main()
 {
   int x, k;
   scanf("%d %d", &x, &k);
-  int s= increas(x, k);
 {
-  scanf("%d", s);
+  printf("%d", increas(x, k));
 }
   return 0;
 }
