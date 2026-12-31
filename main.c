@@ -5,8 +5,9 @@ int subtract(int a, int b)
 }
 int main() 
 { 
-  int kq= subtract(x,y);
-  scanf("%d, %d", a, b)
+  int x, y;
+  int kq= subtract(x, y);
+  scanf("%d, %d", x, y);
   {
   printf ("%d", kq); 
   }
