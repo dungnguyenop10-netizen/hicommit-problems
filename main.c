@@ -5,10 +5,12 @@ int increas(int x, int k)
 }
 int main()
 {
-  int x, k;
+  int a, x, k;
   scanf("%d %d", &x, &k);
+  int s=increas(x, k);
+  
 {
-  printf("%d", increas(x, k));
+  printf("%d %d", x, s);
 }
   return 0;
 }
