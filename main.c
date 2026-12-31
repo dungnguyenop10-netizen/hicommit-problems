@@ -5,11 +5,11 @@ int subtract(int a, int b)
 }
 int main() 
 { 
-  int x, y;
-  int kq= subtract(x, y);
-  scanf("%d, %d", x, y);
+  int a, b;
+  int s= subtract(a, b);
+  scanf("%d, %d", &a, &b);
   {
-  printf ("%d", kq); 
+  printf ("%d", s); 
   }
   return 0;
 }
