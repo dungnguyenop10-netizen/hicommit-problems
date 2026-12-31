@@ -4,10 +4,9 @@ int subtract(int a, int b)
     return a-b;
 }
 int main() 
-{
-  
-  int x=3, y=6;
+{ 
   int kq= subtract(x,y);
+  scanf("%d, %d", a, b)
   {
   printf ("%d", kq); 
   }
