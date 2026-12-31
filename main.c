@@ -1,11 +1,14 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
-int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+int increas(int a, int b)
+{
+  return s=a+b
 }
+int main()
+{
+  int x, k;
+  scanf("%d %d", &X, &k)
+  int s= increas(int a, int b);
+{
+  scanf("%d", s)
+}
+  return 0;
