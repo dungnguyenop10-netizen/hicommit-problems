@@ -5,7 +5,7 @@ int main()
 {
   int a, b, c;
   scanf("%d %d %d", &a, &b, &c);
-  int s =max3(a, b, c);
+  // int s =max3(a, b, c);
   int max=a;
   if (b>max)
   max=b;
