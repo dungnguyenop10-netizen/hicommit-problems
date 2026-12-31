@@ -1,11 +1,10 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
-int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+int subtract(int a, int b)
+int main() 
+{
+  return a-b;
+  int x=3, y=6;
+  int kq= subtract(x,y);
+  printf ("%d", kq);  
+  return 0;
 }
