@@ -1,8 +1,11 @@
 #include <stdio.h>
 int subtract(int a, int b)
+{
+    return a-b;
+}
 int main() 
 {
-  return a-b;
+  
   int x=3, y=6;
   int kq= subtract(x,y);
   {
