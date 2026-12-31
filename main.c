@@ -1,14 +1,15 @@
 #include <stdio.h>
-int increas(int a, int b)
+int increas(int x, int k)
 {
-  return s=a+b
+  return x+k;
 }
 int main()
 {
   int x, k;
-  scanf("%d %d", &X, &k)
-  int s= increas(int a, int b);
+  scanf("%d %d", &x, &k);
+  int s= increas(x, k);
 {
-  scanf("%d", s)
+  scanf("%d", s);
 }
   return 0;
+}
