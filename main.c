@@ -11,7 +11,7 @@ int main()
         b=b+(a%10);
         a=a/10;
     }
-    printf("%d", b);
+    printf("%d ", b);
 }
 {
     int x, y=0;
