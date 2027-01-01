@@ -10,5 +10,7 @@ int main()
 }
 void swap(int *a, int *b)
 {
- return b, a;
+  int t=*a;
+  *a=*b;
+  *b=t;
 }
