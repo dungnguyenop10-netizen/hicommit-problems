@@ -1,11 +1,17 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
-
-int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+void swap(int *a, int *b);
+void sort3(int *a, int *b, int *c);
+int main() 
+{
+  int a, b, c;
+  scanf("%d %d %d", &a, &b, &c);
+  swap(&a, &b);
+  printf("%d %d %d", a, b, c);
+  return 0;
+}
+void swap(int *a, int *b)
+{
+  int t=*a;
+  *a=*b;
+  *b=t;
 }
