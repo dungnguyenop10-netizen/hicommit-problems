@@ -2,7 +2,7 @@
 int main() 
 {
   int n;
-  int s=0;
+  int s=1;
     scanf("%d", &n);
    for (int i =1; i<=n; i++)
   {
