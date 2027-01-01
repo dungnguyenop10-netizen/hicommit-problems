@@ -15,3 +15,18 @@ void swap(int *a, int *b)
   *a=*b;
   *b=t;
 }
+void sort3(int *a, int *b, int *c)
+{
+    if(*a>*b);
+    {
+    swap (a,b);
+    }
+    if(*a>*c);
+    {
+        swap(a,c);
+    }
+    if(*b>*c);
+    {
+        swap(b,c);
+    }
+}
