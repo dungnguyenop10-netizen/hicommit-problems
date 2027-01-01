@@ -4,11 +4,11 @@ int main()
 {
   int a, b;
   scanf("%d %d", &a, &b);
-  voide swap(int a, int b);
+  swap (&a, &b);
   printf("%d %d", a, b); 
   return 0;
 }
-voide swap(int *a, int *b)
+void swap(int *a, int *b)
 {
  return b, a;
 }
