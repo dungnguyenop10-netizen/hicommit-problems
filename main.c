@@ -8,7 +8,7 @@ int main()
   scanf("%f %f %f", &a, &b, &c);
   if(T=((a+(2*b)+(3*c))/6))
   {
-    printf("%f", T);
+    printf("%.2f", T);
   }
   return 0;
 }
