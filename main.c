@@ -17,15 +17,15 @@ void swap(int *a, int *b)
 }
 void sort3(int *a, int *b, int *c)
 {
-    if(*a>*b);
+    if(*a>*b)
     {
     swap (a,b);
     }
-    if(*a>*c);
+    if(*a>*c)
     {
         swap(a,c);
     }
-    if(*b>*c);
+    if(*b>*c)
     {
         swap(b,c);
     }
