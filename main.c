@@ -1,11 +1,14 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
-int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+int main() 
+{
+  double average(int a, int b, int c);
+  float T;
+  float a, b, c;
+  scanf("%f %f %f", &a, &b, &c);
+  if(T=((a+(2*b)+(3*c))/6))
+  {
+    printf("%f", T);
+  }
+  return 0;
 }
