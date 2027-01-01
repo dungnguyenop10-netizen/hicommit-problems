@@ -5,7 +5,7 @@ int main()
 {
   int a, b, c;
   scanf("%d %d %d", &a, &b, &c);
-  swap(&a, &b);
+  sort3(&a, &b, &c);
   printf("%d %d %d", a, b, c);
   return 0;
 }
